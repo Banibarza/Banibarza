@@ -2,7 +2,7 @@
   <img src="assets/banner.gif" width="100%" alt="Banner" />
 </p>
 
-<h1 align="center">Hola, soy Bani Rafael Juárez Barza</h1>
+<h1 align="center">Hola, soy Bani Rafael Juarez Barza</h1>
 
 <p align="center">
   <a href="https://github.com/Banibarza">
